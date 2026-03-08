@@ -169,3 +169,8 @@ Contributions are what make the open-source community such an amazing place to l
 ## 📄 License
 
 Distributed under the MIT License. See `LICENSE` for more information.
+
+## Developer Team
+
+  - Óscar Rodríguez - [@osrodgon](https://github.com/osrodgon)
+  - Alfonso Bermúdez - [@GHalfbbt](https://github.com/GHalfbbt)
